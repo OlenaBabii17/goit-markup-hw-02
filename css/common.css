@@ -1,0 +1,26 @@
+body {
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  color: #434455;
+}
+
+.team,
+.team-title,
+.portfolio-title {
+  text-align: center;
+  color: #2e2f42;
+}
+a {
+  text-decoration: none;
+}
+button {
+  cursor: pointer;
+}
+
+ol,
+ul {
+  list-style-type: none;
+}
