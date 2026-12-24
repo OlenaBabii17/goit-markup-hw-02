@@ -5,6 +5,7 @@
   line-height: 1.33333;
   color: #2e2f42;
   text-transform: uppercase;
+  letter-spacing: 0.03em;
 }
 .header-logo span {
   color: #4d5ae5;
